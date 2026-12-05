@@ -1,0 +1,71 @@
+{
+  "manifest_version": 2,
+  "name": "Tiberius",
+  "version": "1.1",
+  "description": "Sci-fi HUD theme in teal and orange, matching the Tiberius theme for KDE Plasma.",
+  "author": "Rey Osman",
+  "homepage_url": "https://github.com/reynsys/Tiberius-Firefox",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tiberius-theme@reynsys",
+      "strict_min_version": "115.0"
+    }
+  },
+  "theme": {
+    "images": {
+      "theme_frame": "images/header.png",
+      "additional_backgrounds": [
+        "images/header-left.png"
+      ]
+    },
+    "properties": {
+      "color_scheme": "dark",
+      "content_color_scheme": "dark",
+      "additional_backgrounds_alignment": [
+        "left top"
+      ],
+      "additional_backgrounds_tiling": [
+        "no-repeat"
+      ]
+    },
+    "colors": {
+      "frame": "#0c0e11",
+      "frame_inactive": "#0c0e11",
+      "tab_background_text": "#dce3e8",
+      "tab_selected": "#1a1e22",
+      "tab_text": "#f28c38",
+      "tab_line": "#f28c38",
+      "tab_loading": "#22d3c5",
+      "tab_background_separator": "rgba(34,211,197,0.3)",
+      "toolbar": "#1a1e22",
+      "toolbar_text": "#dce3e8",
+      "toolbar_field": "#17191e",
+      "toolbar_field_text": "#dce3e8",
+      "toolbar_field_border": "rgba(34,211,197,0.45)",
+      "toolbar_field_focus": "#17191e",
+      "toolbar_field_text_focus": "#ffffff",
+      "toolbar_field_border_focus": "#f28c38",
+      "toolbar_field_highlight": "rgba(242,140,56,0.85)",
+      "toolbar_field_highlight_text": "#ffffff",
+      "toolbar_top_separator": "rgba(34,211,197,0.35)",
+      "toolbar_bottom_separator": "rgba(242,140,56,0.6)",
+      "toolbar_vertical_separator": "rgba(34,211,197,0.25)",
+      "icons": "#3fe0d0",
+      "icons_attention": "#f28c38",
+      "button_background_hover": "rgba(34,211,197,0.15)",
+      "button_background_active": "rgba(242,140,56,0.35)",
+      "popup": "#1e2227",
+      "popup_text": "#3fe0d0",
+      "popup_border": "rgba(242,140,56,0.7)",
+      "popup_highlight": "rgba(242,140,56,0.35)",
+      "popup_highlight_text": "#ffffff",
+      "sidebar": "#17191e",
+      "sidebar_text": "#dce3e8",
+      "sidebar_border": "rgba(34,211,197,0.3)",
+      "sidebar_highlight": "#1aa89d",
+      "sidebar_highlight_text": "#ffffff",
+      "ntp_background": "#0c0e11",
+      "ntp_text": "#dce3e8"
+    }
+  }
+}
