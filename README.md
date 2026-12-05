@@ -40,3 +40,4 @@ It also builds the matching Thunderbird theme. The version number is in `source/
 ## License
 
 GPL-3.0-or-later. Made by Rey Osman. The artwork is original.
+On addons.mozilla.org, which only offers Creative Commons licences for themes, it is published under CC BY-SA 4.0.
