@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Tiberius",
-  "version": "1.2",
+  "version": "1.3",
   "description": "Sci-fi HUD theme in teal and orange, matching the Tiberius theme for KDE Plasma.",
   "author": "Rey Osman",
   "homepage_url": "https://github.com/reynsys/Tiberius-Firefox",
@@ -13,31 +13,43 @@
   },
   "theme": {
     "images": {
-      "theme_frame": "images/header.png",
+      "theme_frame": "images/header.svg",
       "additional_backgrounds": [
-        "images/header-rail.png"
+        "images/left.svg",
+        "images/centre.svg",
+        "images/bottom-right.svg",
+        "images/bottom-rail.svg",
+        "images/grid.svg"
       ]
     },
     "properties": {
       "color_scheme": "dark",
       "content_color_scheme": "dark",
       "additional_backgrounds_alignment": [
+        "left top",
+        "center top",
+        "right bottom",
+        "left bottom",
         "left top"
       ],
       "additional_backgrounds_tiling": [
-        "repeat-x"
+        "no-repeat",
+        "no-repeat",
+        "no-repeat",
+        "repeat-x",
+        "repeat"
       ]
     },
     "colors": {
       "frame": "#0c0e11",
       "frame_inactive": "#0c0e11",
       "tab_background_text": "#dce3e8",
-      "tab_selected": "#1a1e22",
+      "tab_selected": "rgba(20,23,27,0.5)",
       "tab_text": "#f28c38",
       "tab_line": "#f28c38",
       "tab_loading": "#22d3c5",
       "tab_background_separator": "rgba(34,211,197,0.3)",
-      "toolbar": "#1a1e22",
+      "toolbar": "rgba(20,23,27,0.4)",
       "toolbar_text": "#dce3e8",
       "toolbar_field": "#17191e",
       "toolbar_field_text": "#dce3e8",
@@ -47,7 +59,7 @@
       "toolbar_field_border_focus": "#f28c38",
       "toolbar_field_highlight": "rgba(242,140,56,0.85)",
       "toolbar_field_highlight_text": "#ffffff",
-      "toolbar_top_separator": "rgba(34,211,197,0.35)",
+      "toolbar_top_separator": "rgba(34,211,197,0.5)",
       "toolbar_bottom_separator": "rgba(242,140,56,0.6)",
       "toolbar_vertical_separator": "rgba(34,211,197,0.25)",
       "icons": "#3fe0d0",
