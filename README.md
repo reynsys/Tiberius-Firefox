@@ -12,12 +12,15 @@ A sci-fi HUD theme for Firefox in teal and orange, made to match the
   readouts and a bar graph
 - HUD rails along the very top and on the line between the tabs and the toolbar, with a centre marker that
   stays in the middle at any window width
-- A Tiberius logo plate between the reload button and the address bar
+- A console frame for the toolbar buttons, with one bay per button, fading out under the address bar
+- Moving lights: lights run along the rails and around the button frame, a scan beam crosses the readout panel,
+  the gauge, bars and power meter move, and the logo and name glow. Smooth, at 30 pictures a second
 - The open tab is marked with an orange line and orange text
 - Teal toolbar icons; the address bar gets a teal border, orange when you click into it
 - Menus, right-click menus and address bar suggestions in teal, with an orange glow on the row under the mouse
 - Dark sidebar and New Tab page; Settings and Firefox's other own pages follow dark mode
-- The pictures are drawn at double size, so they stay sharp on scaled screens (150%, 200%)
+- The pictures are drawn at double size, so they stay sharp on scaled screens (150%, 200%);
+  the moving lights are drawn at normal size
 
 A theme only colours Firefox itself. Websites look the same as before.
 
@@ -41,10 +44,15 @@ License, see `source/OFL-Oxanium.txt`) and the Tiberius logo (`source/tiberius-l
     python3 source/make-tiberius-mozilla.py out/
 
 It also builds the matching Thunderbird theme. The version number is in `source/VERSION-mozilla`.
-Add `--png` to write plain PNG pictures instead of the sharper SVG ones.
+Add `--png` to write plain PNG pictures instead of the sharper SVG ones, `--still` to leave out the animation, or
+`--fps=20` for fewer pictures a second. The animation used about 15% of one processor core on the laptop it was made
+on; at 20 pictures a second about 11%, and about 1% without it.
 
 ### Changes
 
+- **1.4** The HUD moves: lights along the rails, a scan beam, a working gauge, bars and power meter, and a glowing logo
+  and name. The toolbar buttons sit in their own console frame; the old logo plate, which ended up behind the Reload and
+  Home buttons, is gone, and so are the marks behind the extension icons.
 - **1.3** A real HUD look instead of just colours: a grid across the whole top area, a readout panel with the
   Tiberius logo next to the window buttons, a logo plate beside the address bar, rails and a centre marker on the
   line between the tabs and the toolbar, and a see-through toolbar so the HUD shows behind it. Sharp on scaled screens.

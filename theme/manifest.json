@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Tiberius",
-  "version": "1.3",
+  "version": "1.4",
   "description": "Sci-fi HUD theme in teal and orange, matching the Tiberius theme for KDE Plasma.",
   "author": "Rey Osman",
   "homepage_url": "https://github.com/reynsys/Tiberius-Firefox",
@@ -13,8 +13,11 @@
   },
   "theme": {
     "images": {
-      "theme_frame": "images/header.svg",
+      "theme_frame": "images/moving-right.png",
       "additional_backgrounds": [
+        "images/moving-left.png",
+        "images/moving-centre.png",
+        "images/header.svg",
         "images/left.svg",
         "images/centre.svg",
         "images/bottom-right.svg",
@@ -28,11 +31,17 @@
       "additional_backgrounds_alignment": [
         "left top",
         "center top",
+        "right top",
+        "left top",
+        "center top",
         "right bottom",
         "left bottom",
         "left top"
       ],
       "additional_backgrounds_tiling": [
+        "no-repeat",
+        "no-repeat",
+        "no-repeat",
         "no-repeat",
         "no-repeat",
         "no-repeat",
